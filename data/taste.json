@@ -1,6 +1,6 @@
 {
   "source": "data/who-i-am.md",
-  "updatedAt": "2026-09-12",
+  "updatedAt": "2026-09-13",
   "likes": [
     "cozy homey café rooms (haepinest) — decent coffee is enough when the room feels like home",
     "focused burrito/taco rooms with a fun sit-down atmosphere (Machete Burrito Kartell) — decent food is enough when the room is good",
@@ -35,6 +35,7 @@
     "checklist sightseeing",
     "optimizing for cheapest",
     "huge lists",
+    "€50–80 wine-bistro / enoteca bills for a normal casual dinner (Enoteca de Olyphant) — the room can be fine; the price band is not casual",
     "KLIMENTI'S-style fancy host-chef rooms for a normal dinner — open kitchen, tasting-menu vibe, too dressy",
     "Michelin or formal dining as a default",
     "excessively heavy food",
@@ -83,10 +84,19 @@
     "preferEditorialAndLocalConsensusOverGoogleRank": true,
     "areaFromQuery": "When the question names an area, search that area first. One well-chosen place there beats a better cuisine match farther out. Do not store the area.",
     "skipVisited": "If he asks for a restaurant tonight or near here, do not pick a place already in history.json unless he asks to go back. Liked visits are more-like-this, not go-again.",
-    "casualTonight": "A normal dinner near the hotel should be casual. Dressier is only fine when he already knows the cooking is worth it (Preysinggarten). Do not send KLIMENTI'S-style fancy as the default.",
+    "casualTonight": "A normal dinner near the hotel should be casual, including the bill. Skip €50–80 enoteca/wine-bistro prices (Enoteca de Olyphant) unless he already wants that. Dressier is only fine when he already knows the cooking is worth it (Preysinggarten). Do not send KLIMENTI'S-style fancy as the default.",
     "coffeeRoast": "Prefers darker than the current light-roast trend. Sweet Spot is a true coffee place but exclusively light roast. Before sending him back, check sweetspotkaffee.de/kaffee for the weekly lots. In the cafe they pour two espressos only; ask for the nutty/chocolate (usually South/Central America) guest, not the floral filter. Do not expect a dark roast there unless that page stops saying exclusively light."
   },
   "log": [
+    {
+      "at": "2026-09-13",
+      "suggestion": "Enoteca de Olyphant",
+      "city": "Amsterdam",
+      "kind": "eat",
+      "feedback": "not_for_me",
+      "note": "Might be good but not casual. €50–80 is relatively high for a normal dinner.",
+      "tasteChange": "Casual tonight includes the bill. Skip €50–80 wine-bistro/enoteca prices unless he already wants that night."
+    },
     {
       "at": "2026-09-06",
       "suggestion": "Preysinggarten vs Hai/Spicery",
