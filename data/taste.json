@@ -1,7 +1,8 @@
 {
   "source": "data/who-i-am.md",
-  "updatedAt": "2026-09-13",
+  "updatedAt": "2026-12-26",
   "likes": [
+    "Tel Aviv corner-bistro sharing plates with Mediterranean and Eastern European twists (85/15) — warm room, not a tasting-menu night",
     "cozy homey café rooms (haepinest) — decent coffee is enough when the room feels like home",
     "focused burrito/taco rooms with a fun sit-down atmosphere (Machete Burrito Kartell) — decent food is enough when the room is good",
     "own-roastery specialty coffee bars (Man Versus Machine, Unbound)",
@@ -30,6 +31,7 @@
     "morning runs 8-12 km along parks, rivers, waterfronts"
   ],
   "dislikes": [
+    "HaAchim — not more than OK; local Israeli sharing is not enough if the cooking is only okay",
     "Yum2Take-style fast-food Asian chains (counter, pager, disaster)",
     "tourist traps and generic recommendations",
     "checklist sightseeing",
@@ -88,6 +90,33 @@
     "coffeeRoast": "Prefers darker than the current light-roast trend. Sweet Spot is a true coffee place but exclusively light roast. Before sending him back, check sweetspotkaffee.de/kaffee for the weekly lots. In the cafe they pour two espressos only; ask for the nutty/chocolate (usually South/Central America) guest, not the floral filter. Do not expect a dark roast there unless that page stops saying exclusively light."
   },
   "log": [
+    {
+      "at": "2026-12-26",
+      "suggestion": "85/15",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "feedback": "like",
+      "note": "Went once. Liked it.",
+      "tasteChange": "Added Tel Aviv corner-bistro sharing plates with Mediterranean and Eastern European twists (85/15). Treat as more-like-this. Skip Ouzeria unless he asks to go back. HaAchim is not more than OK."
+    },
+    {
+      "at": "2026-12-26",
+      "suggestion": "HaAchim",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "feedback": "not_for_me",
+      "note": "Not more than OK.",
+      "tasteChange": "Do not send HaAchim as a pick. Local Israeli shareable is not enough if the cooking is only okay."
+    },
+    {
+      "at": "2026-12-26",
+      "suggestion": "Ouzeria",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "feedback": "not_for_me",
+      "note": "Already went. Skip as a new pick.",
+      "tasteChange": "Ouzeria is visited. Skip unless he asks to go back."
+    },
     {
       "at": "2026-09-13",
       "suggestion": "Enoteca de Olyphant",

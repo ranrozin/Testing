@@ -79,6 +79,30 @@
       "visitedAt": "2026-09",
       "liked": true,
       "notes": "Went. Nice, cozy, homey. Decent coffee — the room more than the cup."
+    },
+    {
+      "name": "Ouzeria",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "visitedAt": "2026-12",
+      "liked": true,
+      "notes": "Went. Already been; skip unless they ask to return."
+    },
+    {
+      "name": "HaAchim",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "visitedAt": "2026-12",
+      "liked": false,
+      "notes": "Not more than OK."
+    },
+    {
+      "name": "85/15",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "visitedAt": "2026-12",
+      "liked": true,
+      "notes": "Went once. Liked it. Corner bistro, sharing plates, Mediterranean with Eastern European twists."
     }
   ]
 }
