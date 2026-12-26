@@ -53,14 +53,20 @@ Obey the question’s constraint first. Taste filters inside that constraint. Do
 **Search so you do not miss the obvious local place**
 
 - Query: the area he named + the streets around it. Not cuisine keywords in another quarter.
-- Check current identity of a venue. A 2026 relaunch (new chef/concept, SZ / Abendzeitung / CN Traveller) is a new restaurant. Do not dismiss it on old mixed reviews of the previous operator.
+- Check current identity of a venue. A 2026 relaunch (new chef/concept, newspaper critic review) is a new restaurant. Do not dismiss it on old mixed reviews of the previous operator.
 - Skip station-front and landmark-adjacent tourist rooms. A neighborhood institution on the next street is not a tourist trap just because it is known.
+
+**What counts as evidence**
+
+- Use newspaper restaurant criticism (Haaretz, SZ, and the like) or people reviews that are specific and have enough volume for high confidence.
+- Do not use Time Out, Eater-style listicles, or similar “best of” roundups. Treat them as paid ads. They are not a reason to pick a place, and they do not raise `editorial`.
+- Google stars alone are not evidence. Volume plus what the reviews actually say can be. A place with thousands of reviews can still be only okay (HaAchim).
 
 **Shape of the answer**
 
 - One-place questions → one pick, one sentence why it fits *this* ask (near, open, nice, his taste).
 - Broader asks → 2–4 choices, then one clear pick: "I would choose X because…"
-- Cite who-i-am or taste. Not Google rank.
+- Cite who-i-am, taste, a newspaper critic, or high-volume people reviews. Not Time Out. Not Google rank.
 - Do not invent confidence. If unverified, say so.
 - Italian only if excellent, belongs there, or someone in the group wants it.
 - No chains unless they asked for convenience.
@@ -135,7 +141,7 @@ How to score (judgments, not Google stars):
 | near_now | in the asked area, walkable for this ask, and open | filter |
 | neighborhood | interesting streets, not famous-for-famous | filter / context |
 | family_easy | Shir can eat simply | filter |
-| editorial | SZ / local press / good writers | confidence |
+| editorial | Haaretz-style critic, or enough sound people reviews | confidence |
 
 In the answer, show place score, why (bonus hits and weak spots), and confidence. If something is out, say the **filter** that failed, not a worse restaurant score:
 

@@ -31,6 +31,7 @@
     "morning runs 8-12 km along parks, rivers, waterfronts"
   ],
   "dislikes": [
+    "Time Out and similar paid-ad listicles as a reason to pick a restaurant",
     "HaAchim — not more than OK; local Israeli sharing is not enough if the cooking is only okay",
     "Yum2Take-style fast-food Asian chains (counter, pager, disaster)",
     "tourist traps and generic recommendations",
@@ -83,13 +84,23 @@
     "citeWhyForRan": true,
     "doNotInventConfidence": true,
     "sayWhenUnverified": true,
-    "preferEditorialAndLocalConsensusOverGoogleRank": true,
+    "preferEditorialAndLocalConsensusOverGoogleRank": false,
+    "sources": "Do not use Time Out, Eater-style listicles, or similar paid-ad 'best of' lists. Use newspaper restaurant criticism (Haaretz and the like) or people reviews that are specific and have enough volume for high confidence. Stars alone are not evidence. Volume is not a substitute for reading what people actually said.",
     "areaFromQuery": "When the question names an area, search that area first. One well-chosen place there beats a better cuisine match farther out. Do not store the area.",
     "skipVisited": "If he asks for a restaurant tonight or near here, do not pick a place already in history.json unless he asks to go back. Liked visits are more-like-this, not go-again.",
     "casualTonight": "A normal dinner near the hotel should be casual, including the bill. Skip €50–80 enoteca/wine-bistro prices (Enoteca de Olyphant) unless he already wants that. Dressier is only fine when he already knows the cooking is worth it (Preysinggarten). Do not send KLIMENTI'S-style fancy as the default.",
     "coffeeRoast": "Prefers darker than the current light-roast trend. Sweet Spot is a true coffee place but exclusively light roast. Before sending him back, check sweetspotkaffee.de/kaffee for the weekly lots. In the cafe they pour two espressos only; ask for the nutty/chocolate (usually South/Central America) guest, not the floral filter. Do not expect a dark roast there unless that page stops saying exclusively light."
   },
   "log": [
+    {
+      "at": "2026-12-26",
+      "suggestion": "Beina / Time Out sourcing",
+      "city": "Tel Aviv",
+      "kind": "eat",
+      "feedback": "not_for_me",
+      "note": "Time Out is a bad review source. Time Out and the like are paid ads. Go only to objective reports like Haaretz, or people reviews that are sound and have enough numbers for high confidence.",
+      "tasteChange": "Do not use Time Out or similar listicles. Evidence is Haaretz-style criticism or high-volume people reviews. Beina's Time Out ranking is not a reason to pick it."
+    },
     {
       "at": "2026-12-26",
       "suggestion": "85/15",

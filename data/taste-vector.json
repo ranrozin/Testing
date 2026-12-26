@@ -1,5 +1,5 @@
 {
-  "note": "Score the restaurant only: weighted average of the core axes, 0-1, higher = better. Where he is, walk, open-now, and family are gates from the current question, never the score. Affinity is a small bonus when present. editorial is confidence, not rank.",
+  "note": "Score the restaurant only: weighted average of the core axes, 0-1, higher = better. Where he is, walk, open-now, and family are gates from the current question, never the score. Affinity is a small bonus when present. editorial is confidence, not rank: Haaretz-style criticism or enough sound people reviews, never Time Out.",
   "source": "data/who-i-am.md",
   "updatedAt": "2026-09-07",
   "dimensions": [
